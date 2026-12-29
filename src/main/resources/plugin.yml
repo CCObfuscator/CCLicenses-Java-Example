@@ -1,0 +1,4 @@
+name: LicensedPlugin
+main: example.LicensedPlugin
+version: ${version}
+api-version: "1.20"
